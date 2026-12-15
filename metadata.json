@@ -1,0 +1,8 @@
+{
+  "name": "Bar 4 VISUAL CODE  2 ",
+  "description": "Transform sketches, photos, and ideas into interactive web artifacts using Gemini 3.removed editor",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
